@@ -1,0 +1,7 @@
+*.exe
+*.o
+test_logic
+bin/
+obj/
+*.layout
+*.depend
